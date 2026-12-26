@@ -1,0 +1,178 @@
+{
+  "dataset": "C:\\Users\\Asus\\Desktop\\dataset\\bank+marketing\\bank-additional\\bank-additional\\bank-additional-full.csv",
+  "target": "y",
+  "model": "logistic_regression",
+  "selected_model_file": "logistic_regression.joblib",
+  "feature_columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "categorical_columns": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "numeric_columns": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "categorical_options": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single",
+      "unknown"
+    ],
+    "education": [
+      "basic.4y",
+      "basic.6y",
+      "basic.9y",
+      "high.school",
+      "illiterate",
+      "professional.course",
+      "university.degree",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "day_of_week": [
+      "fri",
+      "mon",
+      "thu",
+      "tue",
+      "wed"
+    ],
+    "poutcome": [
+      "failure",
+      "nonexistent",
+      "success"
+    ]
+  },
+  "numeric_medians": {
+    "age": 38.0,
+    "campaign": 2.0,
+    "pdays": 999.0,
+    "previous": 0.0,
+    "emp.var.rate": 1.1,
+    "cons.price.idx": 93.749,
+    "cons.conf.idx": -41.8,
+    "euribor3m": 4.857,
+    "nr.employed": 5191.0
+  },
+  "metrics": {
+    "accuracy": 0.8302574065080136,
+    "precision": 0.3591127098321343,
+    "recall": 0.6454741379310345,
+    "f1": 0.46147919876733434,
+    "roc_auc": 0.8002313979248059
+  },
+  "confusion_matrix": [
+    [
+      6239,
+      1069
+    ],
+    [
+      329,
+      599
+    ]
+  ],
+  "training_time_seconds": 0.36713959999997314,
+  "row_count": 41176,
+  "original_row_count": 41188,
+  "duplicate_rows_found": 12,
+  "duplicate_policy": "Exact duplicate rows removed with keep='first'; original CSV unchanged.",
+  "unknown_strategy": "Preserved as a separate categorical value, not converted to missing.",
+  "duration_excluded": true,
+  "train_test_split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "class_imbalance_handling": {
+    "logistic_regression": "balanced class_weight",
+    "decision_tree": "balanced class_weight",
+    "random_forest": "balanced class_weight"
+  },
+  "selection_criterion": "Lexicographic: maximize F1-score, then ROC-AUC, then accuracy.",
+  "model_files": {
+    "logistic_regression": "logistic_regression.joblib",
+    "decision_tree": "decision_tree.joblib",
+    "random_forest": "random_forest.joblib"
+  },
+  "comparison_csv": "C:\\Users\\Asus\\Desktop\\dataset\\outputs\\model_comparison.csv",
+  "comparison_plot": "C:\\Users\\Asus\\Desktop\\dataset\\outputs\\model_comparison.png"
+}
